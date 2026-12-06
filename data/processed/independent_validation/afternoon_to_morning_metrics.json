@@ -1,0 +1,77 @@
+{
+    "training_session": "Afternoon",
+    "testing_session": "Morning",
+    "training_rows": 225745,
+    "testing_rows": 191033,
+    "features_used": 68,
+    "training_classes": [
+        "BENIGN",
+        "DDoS"
+    ],
+    "testing_classes": [
+        "BENIGN",
+        "Bot"
+    ],
+    "evaluation_classes": [
+        "BENIGN",
+        "Bot",
+        "DDoS"
+    ],
+    "accuracy": 0.9896143598226484,
+    "balanced_accuracy": 0.4999523978272253,
+    "classification_report": {
+        "BENIGN": {
+            "precision": 0.989707614585242,
+            "recall": 0.9999047956544506,
+            "f1-score": 0.9947800737735542,
+            "support": 189067.0
+        },
+        "Bot": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 1966.0
+        },
+        "DDoS": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 0.0
+        },
+        "accuracy": 0.9896143598226484,
+        "macro avg": {
+            "precision": 0.3299025381950807,
+            "recall": 0.3333015985514835,
+            "f1-score": 0.33159335792451805,
+            "support": 191033.0
+        },
+        "weighted avg": {
+            "precision": 0.9795221221819683,
+            "recall": 0.9896143598226484,
+            "f1-score": 0.9845423785845617,
+            "support": 191033.0
+        }
+    },
+    "confusion_matrix": [
+        [
+            189049,
+            0,
+            18
+        ],
+        [
+            1966,
+            0,
+            0
+        ],
+        [
+            0,
+            0,
+            0
+        ]
+    ],
+    "confusion_matrix_labels": [
+        "BENIGN",
+        "Bot",
+        "DDoS"
+    ]
+}

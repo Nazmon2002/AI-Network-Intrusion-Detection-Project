@@ -1,0 +1,20 @@
+{
+    "evaluation_type": "Stratified random holdout test",
+    "test_size": 0.2,
+    "random_state": 42,
+    "training_rows": 333420,
+    "testing_rows": 83356,
+    "feature_count": 68,
+    "classes": [
+        "BENIGN",
+        "Bot",
+        "DDoS"
+    ],
+    "accuracy": 0.9991602284178703,
+    "balanced_accuracy": 0.9792971658894659,
+    "class_distribution_test": {
+        "BENIGN": 57357,
+        "DDoS": 25606,
+        "Bot": 393
+    }
+}
